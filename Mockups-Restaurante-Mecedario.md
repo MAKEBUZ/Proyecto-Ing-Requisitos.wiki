@@ -23,3 +23,18 @@
 
 8. HU-RQ0700 Agregar Ingredientes
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/ac375bd6-bb1a-4632-9422-30310580f63b)
+
+9. HU-RQ0800 Editar Ingredientes
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/bc02b228-46db-4d31-a0d5-4a279c8700c2)
+
+10. HU-RQ0900 Cantidad de Preparación
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/0be19943-e3a6-48d7-89cf-7b5d0b2ed87b)
+
+11. HU-RQ1000 Eliminar Receta
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/6a321c06-6595-4b8f-afdf-c0136bc358b9)
+
+12. HU-RQ1100 Eliminar Ingrediente
+
+13. HU-RQ1200 Cerrar Sesión
+
+
