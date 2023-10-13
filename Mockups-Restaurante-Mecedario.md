@@ -17,3 +17,8 @@
 6. HU-RQ0500 Lista de Ingredientes 
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/0a49e29b-2a32-4345-8033-0710d7fc2133)
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/91635932-e24c-498c-a1c7-631b808c8d0d)
+
+7. HU-RQ0600 Edición de Recetas
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/ca884621-eb14-4aab-8813-3a2ce9a0c521)
+
+8. HU-RQ0700 Agregar Ingredientes
