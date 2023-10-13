@@ -11,4 +11,9 @@
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/870325c3-2aa0-4650-a8c6-051ec8a71a2a)
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/2f74e820-1f36-455d-98fb-233db302a91c)
 
+5. HU-RQ0400 Agregar Recetas
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/a00d9dfa-1116-4882-8ba4-86ba5f3392a7)
 
+6. HU-RQ0500 Lista de Ingredientes 
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/0a49e29b-2a32-4345-8033-0710d7fc2133)
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/91635932-e24c-498c-a1c7-631b808c8d0d)
