@@ -34,7 +34,9 @@
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/6a321c06-6595-4b8f-afdf-c0136bc358b9)
 
 12. HU-RQ1100 Eliminar Ingrediente
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/beb9ba72-be40-4934-89de-3979dfaac498)
 
 13. HU-RQ1200 Cerrar Sesión
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/f56f0f49-929d-4caa-a356-d229cef3708e)
 
 
