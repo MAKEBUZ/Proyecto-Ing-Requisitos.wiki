@@ -39,6 +39,3 @@
 13. HU-RQ1200 Cerrar Sesión
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/f56f0f49-929d-4caa-a356-d229cef3708e)
 
-adasdadasadasd
-
-![correccion-mockups-Página-12](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/c35596d9-8e4f-4a51-92e6-da1784566b7b)
