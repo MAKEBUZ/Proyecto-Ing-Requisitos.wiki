@@ -22,3 +22,4 @@
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/ca884621-eb14-4aab-8813-3a2ce9a0c521)
 
 8. HU-RQ0700 Agregar Ingredientes
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/ac375bd6-bb1a-4632-9422-30310580f63b)
