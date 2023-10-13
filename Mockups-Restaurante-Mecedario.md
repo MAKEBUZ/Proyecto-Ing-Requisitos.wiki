@@ -1,5 +1,14 @@
-1.Pantalla principal.
+1. Pantalla principal.
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/e17ce034-3cd2-4120-b5e1-aac54e7abf33)
 
-2.Registro
+2. HU-RQ0100 Registro
 ![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/19be8473-dbc7-42e2-b516-6d8010e6acc8)
+
+3. HU-RQ0200 Inicio de Sesión
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/a0bb72e8-d3ad-4b5f-93b3-2bac8605082b)
+
+4. HU-RQ0300 Lista de Recetas
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/870325c3-2aa0-4650-a8c6-051ec8a71a2a)
+![](https://github.com/MAKEBUZ/Proyecto-Ing-Requisitos/assets/134111264/2f74e820-1f36-455d-98fb-233db302a91c)
+
+
